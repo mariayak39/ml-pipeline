@@ -44,6 +44,7 @@ uv run python -m src.main --model rf --seed 123
 - `src/pipeline.py` — Template Method: каркас пайплайна
 - `src/main.py` — CLI
 - `tests/test_pipeline.py` — тесты данных и пайплайна
+- `RESULTS.md` — примеры вывода пайплайна
 
 ## Воспроизводимость
 
